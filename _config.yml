@@ -1,0 +1,10 @@
+title: rJonesManoel
+lang: pt-BR
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: texto
+exclude:
+  - README.md
+  - CONTRIBUTING.md
