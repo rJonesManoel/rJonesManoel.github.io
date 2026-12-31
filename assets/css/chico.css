@@ -1,0 +1,1 @@
+.chico{width:fit-content;margin:32px auto 24px}.chico img{display:block;transition:transform .2s,filter .2s}.chico:hover img{transform:translateY(-8px);filter:drop-shadow(0 6px 6px rgb(0 0 0 / .18))}@media(max-width:600px){.chico{margin:20px auto 16px}.chico img{width:112px;height:112px}}
